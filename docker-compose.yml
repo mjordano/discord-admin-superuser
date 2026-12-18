@@ -1,0 +1,12 @@
+services:
+  discord-bot:
+    build: .
+    container_name: discord-admin-superuser
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Persist ticket, suggestion, and giveaway data across container restarts
+      - ./src/data:/app/src/data
+      # Mount config.json so you can change channel IDs and settings without rebuilding the image
+      - ./config.json:/app/config.json

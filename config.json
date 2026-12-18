@@ -1,0 +1,33 @@
+{
+  "serverName": "Minecraft Server",
+  "embedColor": "#00FF88",
+  "footerIconUrl": "",
+  "serverIp": "play.example.com",
+  "channels": {
+    "welcomeChannelId": "1573431178084749382",
+    "announcementChannelId": "1574907247543455926",
+    "suggestionsChannelId": "1574908663775232104",
+    "logChannelId": "1573644262153912320",
+    "ticketCategoryId": "1574904902722002964"
+  },
+  "roles": {
+    "adminRoleId": "1573645036019781742",
+    "supportRoleId": "1574551962127437864",
+    "autoRoleId": "1573647471601778692"
+  },
+  "antiSpam": {
+    "enabled": true,
+    "blockInvites": true,
+    "blockIPs": true,
+    "maxDuplicates": 3,
+    "maxMessagesPer5Seconds": 5,
+    "timeoutMinutes": 5,
+    "whitelistDomains": [
+      "example.com",
+      "tenor.com",
+      "giphy.com",
+      "youtube.com",
+      "youtu.be"
+    ]
+  }
+}
